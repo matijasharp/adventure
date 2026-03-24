@@ -1,0 +1,13 @@
+{
+  "pageNo": 0,
+  "pageSize": 50,
+  "totalPageCount": 1,
+  "totalCount": 1,
+  "items": [
+    {
+      "id": 155818,
+      "title": "Default",
+      "defaultPriceCatalog": true
+    }
+  ]
+}

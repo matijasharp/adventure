@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /c/Users/ASUS/Desktop/adventure-landing-boilerplate/src/app/[locale]/)",
+      "Bash(npm install @supabase/supabase-js @supabase/ssr)",
+      "Bash(npm install --save-dev @types/crypto-js)",
+      "Bash(npm run build)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\ASUS\\.claude\\projects\\c--Users-ASUS-Desktop-adventure-landing-boilerplate"
+    ]
+  }
+}
