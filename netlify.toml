@@ -1,0 +1,7 @@
+# Privremena stranica „uskoro” (18. 12. 2026.). Puna stranica vraća se poništavanjem ovog commita.
+[build]
+  command = "echo uskoro"
+  publish = "uskoro"
+
+[build.environment]
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
